@@ -1,29 +1,18 @@
+[![arckhe-formacao-vendas-ia-oportunidades — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/)
+
 # 43 Oportunidades de Ganhar Dinheiro com IA
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Curso interativo em HTML (ARCKHÉ AI), parte da Formação Vendas com IA.
+Quatro trilhas, oito módulos, 58 tópicos e as 43 oportunidades com preço, público e primeiro passo.
 
-
-Curso interativo em HTML (ARCKHê AI), parte da FormaêÂ§êÂ£o Vendas com IA.
-Quatro trilhas, oito mêÂ³dulos, 58 têÂ³picos e as 43 oportunidades com preêÂ§o, pêÂºblico e primeiro passo.
-
-Abra `index.html` no navegador ou acesse https://linnoff88-dev.github.io/
+Abra `index.html` no navegador ou acesse https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/
 
 Sem build, sem servidor: HTML puro com progresso, notas e temas salvos no seu navegador.
 
-<!-- ARCKHê-backlink:v1 -->
-## Mais no ARCKHê AI
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/251-formacao-vendas-com-ia-1-43-oportunidades-de-ganhar-dinheiro-com-ia/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
-<!-- /ARCKHê-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/cursos/251-formacao-vendas-com-ia-1-43-oportunidades-de-ganhar-dinheiro-com-ia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/cursos/)
+<!-- /arckhe-backlink:v1 -->
