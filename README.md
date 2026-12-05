@@ -12,7 +12,7 @@ Sem build, sem servidor: HTML puro com progresso, notas e temas salvos no seu na
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/cursos/251-formacao-vendas-com-ia-1-43-oportunidades-de-ganhar-dinheiro-com-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades/)
 <!-- /arckhe-backlink:v1 -->
